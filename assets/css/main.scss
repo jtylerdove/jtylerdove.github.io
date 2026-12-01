@@ -469,3 +469,266 @@ body.layout--single.wide #main > .sidebar {
     height: 0 !important;
   }
 }
+
+
+/* Compact dropdown navigation */
+.site-dropdown-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  position: relative;
+}
+
+.site-menu {
+  position: relative;
+  margin-left: auto;
+  z-index: 1000;
+}
+
+.site-menu__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid #777;
+  border-radius: 4px;
+  background: #fff;
+  color: #6b7075;
+  cursor: pointer;
+  list-style: none;
+  font-size: 1rem;
+}
+
+.site-menu__toggle::-webkit-details-marker {
+  display: none;
+}
+
+.site-menu__toggle-label {
+  letter-spacing: 0.04em;
+}
+
+.site-menu__dropdown {
+  position: absolute;
+  top: calc(100% + 0.65rem);
+  right: 0;
+  min-width: 13rem;
+  margin: 0;
+  padding: 0.45rem 0;
+  list-style: none;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+}
+
+.site-menu__dropdown li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-menu__dropdown a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 0.7rem 1rem;
+  color: #6b7075;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-menu__dropdown a:hover,
+.site-menu__dropdown a:focus {
+  background: #f3f3f3;
+  color: #333;
+}
+
+.site-menu__divider {
+  height: 1px;
+  margin: 0.35rem 0;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 900px) {
+  .site-dropdown-nav {
+    flex-wrap: wrap;
+  }
+  .site-menu {
+    margin-left: auto;
+  }
+}
+
+
+/* Header alignment: site identity at upper left, menu control at upper right */
+.masthead .masthead__inner-wrap,
+.masthead .masthead__menu,
+.masthead #site-nav.site-dropdown-nav {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.masthead #site-nav.site-dropdown-nav {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 1.5rem;
+}
+
+.masthead #site-nav.site-dropdown-nav > .site-title {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  margin: 0 auto 0 0 !important;
+  padding: 0 !important;
+  line-height: 1.25;
+  white-space: normal;
+}
+
+.masthead #site-nav.site-dropdown-nav > .site-title .site-subtitle {
+  display: block !important;
+  margin: 0.25rem 0 0 !important;
+}
+
+.masthead #site-nav.site-dropdown-nav > .site-menu {
+  position: relative;
+  flex: 0 0 auto !important;
+  margin: 0 0 0 auto !important;
+  align-self: flex-start;
+}
+
+.masthead .site-menu__toggle {
+  display: inline-flex !important;
+  width: auto !important;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .masthead #site-nav.site-dropdown-nav {
+    align-items: flex-start !important;
+    gap: 0.75rem;
+  }
+
+  .masthead #site-nav.site-dropdown-nav > .site-title {
+    max-width: calc(100% - 6rem);
+  }
+}
+
+
+/* Definitive masthead layout: stacked identity at left, compact menu at right */
+.masthead .masthead__inner-wrap {
+  width: 100% !important;
+  max-width: 1600px !important;
+}
+
+.masthead .masthead__menu {
+  width: 100% !important;
+}
+
+.masthead nav#site-nav.site-dropdown-nav {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) max-content !important;
+  grid-template-rows: auto !important;
+  align-items: start !important;
+  justify-content: stretch !important;
+  column-gap: 1.5rem !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+.masthead nav#site-nav.site-dropdown-nav > a.site-title {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  display: block !important;
+  width: max-content !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.25 !important;
+  white-space: normal !important;
+}
+
+.masthead nav#site-nav.site-dropdown-nav > a.site-title .site-subtitle {
+  display: block !important;
+  margin: 0.25rem 0 0 !important;
+}
+
+.masthead nav#site-nav.site-dropdown-nav > details.site-menu {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  display: block !important;
+  position: relative !important;
+  justify-self: end !important;
+  align-self: start !important;
+  flex: none !important;
+  width: max-content !important;
+  min-width: 0 !important;
+  max-width: max-content !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.masthead nav#site-nav.site-dropdown-nav > details.site-menu > summary.site-menu__toggle {
+  display: inline-flex !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: max-content !important;
+  box-sizing: border-box !important;
+  white-space: nowrap !important;
+  border: 1px solid #777 !important;
+}
+
+.masthead nav#site-nav.site-dropdown-nav > details.site-menu > ul.site-menu__dropdown {
+  right: 0 !important;
+  left: auto !important;
+  width: max-content !important;
+  min-width: 13rem !important;
+}
+
+@media (max-width: 600px) {
+  .masthead nav#site-nav.site-dropdown-nav {
+    grid-template-columns: minmax(0, 1fr) max-content !important;
+    column-gap: 0.5rem !important;
+  }
+
+  .masthead nav#site-nav.site-dropdown-nav > a.site-title {
+    width: auto !important;
+    font-size: 0.9rem;
+  }
+
+  .masthead nav#site-nav.site-dropdown-nav > a.site-title .site-subtitle {
+    font-size: 0.65rem;
+  }
+}
+
+
+/* Masthead identity text: use black instead of the theme's blue link color */
+.masthead #site-nav.site-dropdown-nav > a.site-title,
+.masthead #site-nav.site-dropdown-nav > a.site-title:visited,
+.masthead #site-nav.site-dropdown-nav > a.site-title:hover,
+.masthead #site-nav.site-dropdown-nav > a.site-title:focus,
+.masthead #site-nav.site-dropdown-nav > a.site-title .site-subtitle {
+  color: #000 !important;
+}
+
+
+/* Muted medium-gray masthead identity and menu controls */
+.masthead #site-nav.site-dropdown-nav > a.site-title,
+.masthead #site-nav.site-dropdown-nav > a.site-title:visited,
+.masthead #site-nav.site-dropdown-nav > a.site-title:hover,
+.masthead #site-nav.site-dropdown-nav > a.site-title:focus,
+.masthead #site-nav.site-dropdown-nav > a.site-title .site-subtitle {
+  color: #666666 !important;
+}
+
+.masthead nav#site-nav.site-dropdown-nav > details.site-menu > summary.site-menu__toggle,
+.masthead nav#site-nav.site-dropdown-nav > details.site-menu > summary.site-menu__toggle .site-menu__toggle-label,
+.masthead nav#site-nav.site-dropdown-nav > details.site-menu > summary.site-menu__toggle i {
+  color: #666666 !important;
+  border-color: #666666 !important;
+}
