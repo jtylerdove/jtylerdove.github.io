@@ -6,6 +6,7 @@ header:
   overlay_filter: "0.5"
   overlay_image: assets/img/NCAR Sketch.png
   slideshow:
+    - assets/img/New A Fram Inside Render six.png
     - assets/img/Architectural Sketch with Mountain Backdrop.png
     - assets/img/Castle New Render One.jpg
     - assets/img/Zoomed out Front View_Harmony.jpg
