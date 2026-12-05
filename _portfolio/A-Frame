@@ -4,7 +4,7 @@ title: "Rocky Mountain High"
 classes: wide
 excerpt: "A spin on A-Frame design"
 header:
-  image: /assets/img/Castle New Render One.jpg
+  image: assets/img/A Frame Cover.png
   slideshow:
     - /assets/img/Castle New Render One.jpg
     - /assets/img/Castle New Render Two.jpg
