@@ -7,8 +7,8 @@ header:
   image: assets/img/A Frame Cover.png
   slideshow:
     - /assets/img/Castle New Render One.jpg
-    - /assets/img/Castle New Render Two.jpg
-    - /assets/img/Castle New Render Three.jpg
+    - assets/img/A Frame Front ON.png
+    - assets/img/A Frame Cover.png
     - /assets/img/Castle New Render Four.jpg
     - /assets/img/Castle New Render Five.jpg
     - /assets/img/Castle New Render Six.jpg
