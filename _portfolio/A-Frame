@@ -6,7 +6,6 @@ excerpt: "A spin on A-Frame design"
 header:
   image: /assets/img/A Frame Cover.png
   slideshow:
-    - /assets/img/Castle New Render One.jpg
     - assets/img/A Frame Front ON.png
     - assets/img/A Frame Cover.png
     - /assets/img/Castle New Render Four.jpg
