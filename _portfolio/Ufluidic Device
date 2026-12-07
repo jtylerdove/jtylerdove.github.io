@@ -19,7 +19,28 @@ gallery:
 Pinch flow fractionation is the proccess of seperating different particles based on their diamteter using
 the way liquid flows through small channels. The particle positions are controlled using the fluids flow and
 directing particles of different sizes into seperate collection outlets. In this case, the goal was to seperate
-two different sized particles of 53-63 and 125-150 micrometers in diameter, respectively.
+two different sized particles of 53-63 and 125-150 micrometers in diameter, respectively. 
+
+# How Does PPF work? #
+
+The ufluidic device has two inlet channels. One contains the stream with the small and large particles and the other
+consists of the buffer fluid which is denser than the particle fluid and therefore sits below the particle
+inlet stream. The streams converge into a narrow channel called the pinch section. By controlling the flow rates of both inlets, the particle containing liquid 
+can be pushed into a very thin stream along one wall of the channel. This forces the large and small particles to be forced up against the same wall. The particles have
+the same position on their outer edge, but their centers have different locations, a crucial aspect that help create the particle seperation.
+
+After the pinch section, where the particles have been given their starting position, the channel expands into the broadening section where the initial partical 
+seperation occurs. As the fluids expand into the wider area, the particles follow the fluid streamlines, but because the particles cannot occupy the same space,
+the smaller particles whose centers in the pinch section sat closer to the wall, remain closer to the outer wall of the device while the larger particles are displaced
+farther away. Once the particles have time to spread out, theoretically, seperated outlets can collect the particles, sorted by size due to the seperation caused in the 
+broadening section, but this does rely on laminar flow conditions. However, at this small of a scale, it is safe to assume laminar flow is present.
+
+A simple pinch section does not always reliablly seperate particles, so figuring out how optimize seperation is the real challenge in microfludic devices. This is where the 
+world of Enhanced Pinched Flow Fractionation comes in. By implementing a snake-like divider in the broadening section, we create a secondary pinch section that helps create
+more particle seperation. This redivides the broad section into the new narrow enhancement segment and the broad sink section below the snake divider. 
+
+
+
 
 
 
