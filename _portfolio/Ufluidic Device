@@ -1,1 +1,27 @@
+---
+title: "Ufluidic Device"
+
+classes: wide
+excerpt: "microfluidic particle sorting optimization device"
+header:
+  image: assets/img/Walking Into Quad Render.png
+  slideshow:
+    - /assets/img/Across Stree View_Harmony.jpg
+    - /assets/img/Bird's Eye View_Harmony.jpg
+    - /assets/img/Walking Into Quad Render.png
+    - /assets/img/Zoomed out Front View_Harmony.jpg
+  teaser: assets/img/Walking Into Quad Render.png
+gallery:
+  - image_path: /assets/img/Screenshot 2026-09-03 225517.png
+  - image_path: assets/img/Screenshot 2026-09-03 230215.png
+   
+---
+Pinch flow fractionation is the proccess of seperating different particles based on their diamteter using
+the way liquid flows through small channels. The particle positions are controlled using the fluids flow and
+directing particles of different sizes into seperate collection outlets. In this case, the goal was to seperate
+two different sized particles of 53-63 and 125-150 micrometers in diameter, respectively.
+
+
+
+{% include gallery caption="" %}
 
