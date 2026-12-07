@@ -37,7 +37,9 @@ broadening section, but this does rely on laminar flow conditions. However, at t
 
 A simple pinch section does not always reliablly seperate particles, so figuring out how optimize seperation is the real challenge in microfludic devices. This is where the 
 world of Enhanced Pinched Flow Fractionation comes in. By implementing a snake-like divider in the broadening section, we create a secondary pinch section that helps create
-more particle seperation. This redivides the broad section into the new narrow enhancement segment and the broad sink section below the snake divider. 
+more particle seperation. This redivides the broad section into the new narrow enhancement segment that captures a thin stream containing all the particles and the broader 
+sink section below the snake divider that provides a path for most of the particle-free buffer, and has relatively low lydraulic resistance compared to the narrow passage of the 
+enhancement segment. 
 
 
 
