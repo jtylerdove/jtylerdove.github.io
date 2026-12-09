@@ -5,20 +5,14 @@ classes: wide
 excerpt: "Medical Syringe controlling the movement and flow of fluid through both automated and manual operation "
 header:
   image: assets/img/Screenshot 2026-08-31 225315.png
+  slideshow:
+    - /assets/img/Screenshot 2026-08-31 225315.png
+    - /assets/img/Syringe IRL Together.jpg
+    - /assets/img/Syringe IRL Wires Visible.jpg
   teaser: assets/img/Screenshot 2026-08-31 225315.png
-gallery:
-  - url: assets/img/Screenshot 2026-08-31 225315.png
-    image_path: assets/img/Screenshot 2026-08-31 225315.png
-    alt: "placeholder image 1"
-  - url: /assets/img/Cyber-Scooter-2.jpg
-    image_path: assets/img/Cyber-Scooter-2.jpg
-    alt: "placeholder image 2"
-  - url: /assets/img/Cyber-Scooter-3.jpg
-    image_path: assets/img/Cyber-Scooter-3.jpg
-    alt: "placeholder image 3"
----
 
-My team was tasked with designing a compact syringe pump capable of precisely controlling the movement and flow of fluid through both automated and manual operation. Beyond simply creating a functional machine, the project challenged us to develop a design that reflected our assigned team identity: **the Widget Wizards**. I led the physical design of the pump and track while my teammates developed the electrical and control systems, allowing us to approach the project as both an engineering system and a designed object.
+---
+My team was tasked with designing a compact syringe pump capable of precisely controlling the movement and flow of fluid through both automated and manual operation. Beyond simply creating a functional machine, the project challenged us to develop a design that reflected our assigned team identity: the Widget Wizards. I led the physical design of the pump and track while my teammates developed the electrical and control systems, allowing us to approach the project as both an engineering system and a designed object.
 
 At the center of the pump is an **8 mm lead screw and motor system** that converts rotational motion into linear movement. As the motor rotates the lead screw, a pusher block travels along the track, advancing or retracting the syringe plunger. This allows the pump to precisely control the rate at which fluid is dispensed. An Arduino-based control system translates the desired flow rate into motor speed, while manual forward and reverse controls allow the user to position the syringe before operation.
 
