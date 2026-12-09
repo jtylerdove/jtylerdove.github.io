@@ -4,16 +4,13 @@ title: "Ufluidic Device"
 classes: wide
 excerpt: "microfluidic particle sorting optimization device"
 header:
-  image: assets/img/Walking Into Quad Render.png
+  image: assets/img/Tyler's_MicroFluid_Device 2.png
   slideshow:
-    - /assets/img/Across Stree View_Harmony.jpg
-    - /assets/img/Bird's Eye View_Harmony.jpg
-    - /assets/img/Walking Into Quad Render.png
-    - /assets/img/Zoomed out Front View_Harmony.jpg
-  teaser: assets/img/Walking Into Quad Render.png
-gallery:
-  - image_path: /assets/img/Screenshot 2026-09-03 225517.png
-  - image_path: assets/img/Screenshot 2026-09-03 230215.png
+    - /assets/img/Tyler's_MicroFluid_Device.png
+    - /assets/img/Ufluidic IRL One.jpg
+    - /assets/img/Ufluidic IRL Two.jpg
+    - assets/img/Tyler's_MicroFluid_Device 2.png
+  teaser: assets/img/Tyler's_MicroFluid_Device 2.png
    
 ---
 Pinch flow fractionation is the proccess of seperating different particles based on their diamteter using
