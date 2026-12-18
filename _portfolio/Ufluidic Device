@@ -14,13 +14,13 @@ header:
    
 ---
 
-<h2> Introduction <h2>
+<h2> Introduction </h2>
 
 Pinch flow fractionation is the proccess of seperating different particles based on their diamteter using the way liquid flows through small channels. The 
 particle positions are controlled using the fluids flow and directing particles of different sizes into seperate collection outlets. In this case, the goal was 
 to seperate two different sized particles of 53-63 and 125-150 micrometers in diameter, respectively.
 
-<h2> How Does PPF Work? <h2>
+<h2> How Does PPF Work? </h2>
 
 The ufluidic device has two inlet channels. One contains the stream with the small and large particles and the other consists of the buffer fluid which is denser 
 than the particle fluid and therefore sits below the particle inlet stream. The streams converge into a narrow channel called the pinch section. By controlling 
@@ -41,7 +41,7 @@ all the particles and the broader sink section below the snake divider that prov
 resistance compared to the narrow passage of the enhancement segment. Real world applications of this technology include seperation of cells by size for disease or
 genetics testing. Isolating particles in the atmopshere could be another potential application in order to study enviorments.
 
-<h2> How the Device Is Made and Design Choices <h2>
+<h2> How the Device Is Made and Design Choices </h2>
 
 The microfluidic body was made using a resin printed mold and PDMS casting. Resin printing was used for this design because of the technologies high resolution 
 compared to other printing technologies like FFF based 3D printing. This high resolution allowed for the small feature sizes of the microfluidic channels to be 
@@ -65,7 +65,7 @@ larger than the current height of 0.3 mm, the particles would get stuck in the c
 height comes increased risk of sagging of the top surface of the device, also causing fluid disruptions and potentially causing the device to collapse in on the 
 particles trapping them. Therefore, the device is inherently limited by channel height.
 
-<h2> Future Improvements <h2>
+<h2> Future Improvements </h2>
 
 Inlet and Outlet flow rates were not calculated before testing, so random flowrates that were assumed ideal were used. Even with randomized flowrates, the device 
 showed periods of succesful seperation and collection of the different particles. Finding optimized flowrates for the calculated geometry would potentially increase
