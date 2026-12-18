@@ -17,7 +17,7 @@ Pinch flow fractionation is the proccess of seperating different particles based
 positions are controlled using the fluids flow and directing particles of different sizes into seperate collection outlets. In this case, the goal was to seperate two 
 different sized particles of 53-63 and 125-150 micrometers in diameter, respectively. 
 
-## How Does PPF work? ##
+## How Does PPF work?
 
 The ufluidic device has two inlet channels. One contains the stream with the small and large particles and the other
 consists of the buffer fluid which is denser than the particle fluid and therefore sits below the particle
@@ -38,7 +38,7 @@ sink section below the snake divider that provides a path for most of the partic
 enhancement segment. Real world applications of this technology include seperation of cells by size for disease or genetics testing. Isolating particles in the atmopshere could be another potential
 application in order to study enviorments
 
-## How The Device Is Made and Design Choices ##
+## How The Device Is Made and Design Choices
 
 The microfluidic body was made using a resin printed mold and PDMS casting. Resin printing was used for this design because of the technologies high resolution compared to other printing technologies like
 FFF based 3D printing. This high resolution allowed for the small feature sizes of the microfluidic channels to be accurately manufactured. Once the device is printed, Parylene is applied to the resin mold 
@@ -59,7 +59,7 @@ is limited by its height. If a particles diameter is larger than the current hei
 comes increased risk of sagging of the top surface of the device, also causing fluid disruptions and potentially causing the device to collapse in on the particles trapping them. Therefore, the device is inherently 
 limited by channel height.
 
-## Future Improvements ##
+## Future Improvements
 
 Inlet and Outlet flow rates were not calculated before testing, so random flowrates that were assumed ideal were used. Even with randomized flowrates, the device showed periods of succesful seperation and collection 
 of the different particles. Finding optimized flowrates for the calculated geometry would potentially increase the success rate of particle seperation. Additionally, based on the tested results, the large particles traveled
