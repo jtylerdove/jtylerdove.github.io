@@ -13,7 +13,7 @@ header:
   teaser: assets/img/Device Strapped to Probe One.jpg
    
 ---
-## Background
+<h2>Background</h2>
 
 Ellie was born with one hand and one “nub” as she deems it, but this did not stop her from becoming a nurse. She has always found ways to overcome her disability, 
 but Ellie came to Vanderbilt’s engineering students with a problem most people would not even think about: holding an ultrasound probe.
@@ -22,7 +22,7 @@ In order to run ultrasound scans on patients, she would wrap tape around her han
 and did nothing in the court of public opinion as patients would consistently look at Ellie skeptically. She needed a solution so she could progress in her career 
 and navigate her daily responsibilities with a little more ease.
 
-## Design Process
+<h2>Design Process</h2>
 
 After meeting with Ellie, we learned about her problem and what she was looking for in a solution. From there it was up to us, the students, to figure out a solution 
 to her situation.
@@ -31,7 +31,7 @@ Utilizing Fusion360’s top-down modeling allowed us to easily iterate designs a
 ultrasound probe our devices had to hold. Top-down modeling allows the user to edit different components in the same file while being able to reference the geometry 
 and constraints of any other object in the file. This made modeling to the scale of the probe and Ellie’s hand very easy.
 
-## Initial Prototype
+<h2>Initial Prototype</h2>
 
 When testing day came, Ellie was met with a room full of fascinating devices, no one solution was identical to another. Everyone approached the problem from a 
 different angle and Ellie got to try on upwards of twenty different models to fix her problem. In the end, my design was her favorite. My solution was not the 
@@ -46,7 +46,7 @@ easy to get in and out of, and most importantly, was small and inconspicuous. Th
 her to easily maneuver the probe and made it seem to fit seamlessly in her hand. My solution did not draw any attention to the design itself and put the focus on 
 Ellie and her skills. She was not looking for something technically brilliant, she just wanted to be able to blend in and do her job normally.
 
-## Final Design
+<h2>Final Design</h2>
 
 After our first trial run with Ellie, I continued to work on the project attempting to fix two issues with my first design. One, magnets could affect a patient with 
 a pacemaker, so they should not be used for any device that comes close to the heart, which an ultrasound scan of the arm does. Secondly, Ellie wanted a second 
@@ -58,7 +58,7 @@ hold the design together and created the compression needed in the hinge joint.
 
 <img src="assets/img/prototype layout two.jpg" style="width: 100%; height: auto;">
 
-## Reflection
+<h2>Reflection</h2>
 
 This is one of my proudest designs and favorite projects because I got to give a helping hand to someone else. Having the ability to make a positive impactful change 
 in someone’s life potentially because of something I designed and fabricated is why I love design.
