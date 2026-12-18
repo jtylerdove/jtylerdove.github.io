@@ -67,5 +67,14 @@ at a slightly higher flow line than initally predicited, meaning some got sucked
 might allow the larger particles to reach their final predicited flow path. This could be done by increasing the wide section or increasing the distance between the end of the wide section and the start of the outlet collection
 chanels. 
 
+
+<div class="portfolio-video">
+  <video controls playsinline preload="metadata" width="100%">
+    <source src="{{ '/assets/MicroFluid Video.mp4' | relative_url }}" type="video/mp4">
+    Your browser does not support HTML video.
+  </video>
+</div>
+
+
 {% include gallery caption="" %}
 
