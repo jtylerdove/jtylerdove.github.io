@@ -4,13 +4,13 @@ title: "Helping Hand"
 classes: wide
 excerpt: "A Custom Ultrasound Probe for Nurse Ellie"
 header:
-  image: assets/img/Tyler's_MicroFluid_Device 2.png
+  image: assets/img/Device Strapped to Probe One.jpg
   slideshow:
-    - /assets/img/Tyler's_MicroFluid_Device.png
-    - /assets/img/Ufluidic IRL One.jpg
+    - /assets/img/Device Strapped to Probe Two.jpg
+    - /assets/img/Ellie With Probe on Hand.jpg
     - /assets/img/Ufluidic IRL Two.jpg
-    - assets/img/Tyler's_MicroFluid_Device 2.png
-  teaser: assets/img/Tyler's_MicroFluid_Device 2.png
+    - assets/img/Device Strapped to Probe One.jpg
+  teaser: assets/img/Device Strapped to Probe One.jpg
    
 ---
 ## Background
@@ -56,19 +56,15 @@ The priority was still on minimizing the footprint, while having enough height t
 switched out for Velcro to make cleaning between patients easier. Utilizing SLS printing, I fabricated the final design out of PA12 powder. M3 self-threading screws 
 hold the design together and created the compression needed in the hinge joint.
 
+<img src="assets/img/prototype layout two.jpg" style="width: 100%; height: auto;">
+
 ## Reflection
 
 This is one of my proudest designs and favorite projects because I got to give a helping hand to someone else. Having the ability to make a positive impactful change 
 in someone’s life potentially because of something I designed and fabricated is why I love design.
 
-<div class="portfolio-video">
-  <video controls playsinline preload="metadata" width="100%">
-    <source src="{{ '/assets/MicroFluid Video.mp4' | relative_url }}" type="video/mp4">
-    Your browser does not support HTML video.
-  </video>
-</div>
 
-<img src="/assets/img/Technical Drawing with Dotted Wall Segment.png" style="width: 100%; height: auto;">
+
 
 {% include gallery caption="" %}
 
