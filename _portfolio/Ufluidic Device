@@ -13,6 +13,8 @@ header:
   teaser: assets/img/Tyler's_MicroFluid_Device 2.png
    
 ---
+## Introduction
+
 Pinch flow fractionation is the proccess of seperating different particles based on their diamteter using the way liquid flows through small channels. The particle 
 positions are controlled using the fluids flow and directing particles of different sizes into seperate collection outlets. In this case, the goal was to seperate two 
 different sized particles of 53-63 and 125-150 micrometers in diameter, respectively. 
