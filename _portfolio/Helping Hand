@@ -4,78 +4,67 @@ title: "Helping Hand"
 classes: wide
 excerpt: "A Custom Ultrasound Probe for Nurse Ellie"
 header:
-  image: assets/img/Tyler's_MicroFluid_Device 2.png
+  image: assets/img/Device Strapped to Probe One.jpg
   slideshow:
-    - /assets/img/Tyler's_MicroFluid_Device.png
-    - /assets/img/Ufluidic IRL One.jpg
+    - /assets/img/Device Strapped to Probe Two.jpg
+    - /assets/img/Ellie With Probe on Hand.jpg
     - /assets/img/Ufluidic IRL Two.jpg
-    - assets/img/Tyler's_MicroFluid_Device 2.png
-  teaser: assets/img/Tyler's_MicroFluid_Device 2.png
+    - assets/img/Device Strapped to Probe One.jpg
+  teaser: assets/img/Device Strapped to Probe One.jpg
    
 ---
-Pinch flow fractionation is the proccess of seperating different particles based on their diamteter using the way liquid flows through small channels. The particle 
-positions are controlled using the fluids flow and directing particles of different sizes into seperate collection outlets. In this case, the goal was to seperate two 
-different sized particles of 53-63 and 125-150 micrometers in diameter, respectively. 
+<h2>Background</h2>
 
-## How Does PPF work?
+Ellie was born with one hand and one “nub” as she deems it, but this did not stop her from becoming a nurse. She has always found ways to overcome her disability, 
+but Ellie came to Vanderbilt’s engineering students with a problem most people would not even think about: holding an ultrasound probe.
 
-The ufluidic device has two inlet channels. One contains the stream with the small and large particles and the other
-consists of the buffer fluid which is denser than the particle fluid and therefore sits below the particle
-inlet stream. The streams converge into a narrow channel called the pinch section. By controlling the flow rates of both inlets, the particle containing liquid 
-can be pushed into a very thin stream along one wall of the channel. This forces the large and small particles to be forced up against the same wall. The particles have
-the same position on their outer edge, but their centers have different locations, a crucial aspect that help create the particle seperation.
+In order to run ultrasound scans on patients, she would wrap tape around her hand until the ultrasound probe was soundly secured. This was never a perfect solution,
+and did nothing in the court of public opinion as patients would consistently look at Ellie skeptically. She needed a solution so she could progress in her career 
+and navigate her daily responsibilities with a little more ease.
 
-After the pinch section, where the particles have been given their starting position, the channel expands into the broadening section where the initial partical 
-seperation occurs. As the fluids expand into the wider area, the particles follow the fluid streamlines, but because the particles cannot occupy the same space,
-the smaller particles whose centers in the pinch section sat closer to the wall, remain closer to the outer wall of the device while the larger particles are displaced
-farther away. Once the particles have time to spread out, theoretically, seperated outlets can collect the particles, sorted by size due to the seperation caused in the 
-broadening section, but this does rely on laminar flow conditions. However, at this small of a scale, it is safe to assume laminar flow is present.
+<h2>Design Process</h2>
 
-A simple pinch section does not always reliablly seperate particles, so figuring out how optimize seperation is the real challenge in microfludic devices. This is where the 
-world of Enhanced Pinched Flow Fractionation comes in. By implementing a snake-like divider in the broadening section, we create a secondary pinch section that helps create
-more particle seperation. This redivides the broad section into the new narrow enhancement segment that captures a thin stream containing all the particles and the broader 
-sink section below the snake divider that provides a path for most of the particle-free buffer, and has relatively low hydraulic resistance compared to the narrow passage of the 
-enhancement segment. Real world applications of this technology include seperation of cells by size for disease or genetics testing. Isolating particles in the atmopshere could be another potential
-application in order to study enviorments
+After meeting with Ellie, we learned about her problem and what she was looking for in a solution. From there it was up to us, the students, to figure out a solution 
+to her situation.
 
-## How The Device Is Made and Design Choices
+Utilizing Fusion360’s top-down modeling allowed us to easily iterate designs and see how components would come together in space with models of Ellie’s nub and the 
+ultrasound probe our devices had to hold. Top-down modeling allows the user to edit different components in the same file while being able to reference the geometry 
+and constraints of any other object in the file. This made modeling to the scale of the probe and Ellie’s hand very easy.
 
-The microfluidic body was made using a resin printed mold and PDMS casting. Resin printing was used for this design because of the technologies high resolution compared to other printing technologies like
-FFF based 3D printing. This high resolution allowed for the small feature sizes of the microfluidic channels to be accurately manufactured. Once the device is printed, Parylene is applied to the resin mold 
-before casting to create a release layer that helps reduce adhesion between the PDMS and the resin printed mold. This helps preserve the channel geometry and allows the cured device to be removed with less 
-risk of damaging the small features of the microfluidic device. 
+<h2>Initial Prototype</h2>
 
-The channel dimensions were selected to maximize particle separation while maintaining manageable hydraulic resistance and fitting within the available device footprint. The inlet uses an 80° junction 
-and a 3.00 mm pinch channel to converge the particle and buffer fluids, positioning particles against the top wall of the pinch section according to their diameter. A 7.50 mm gap allows the initial particle 
-distribution to develop before entering the enhancement section.
+When testing day came, Ellie was met with a room full of fascinating devices, no one solution was identical to another. Everyone approached the problem from a 
+different angle and Ellie got to try on upwards of twenty different models to fix her problem. In the end, my design was her favorite. My solution was not the 
+most technically advanced or most difficult to design. It probably was not even the most innovative design of the day, but I think it touched on something many of 
+my peers overlooked: simplicity.
 
-The enhancement section is 27.38 mm and is followed by a vertical displacement of 9.84 mm and a wide section of 7.73 mm to provide space for particles to diverge to their respective paths. This geometry is designed around controlling hydraulic 
-resistance between the enhancement and sink channel to encourage the desired flow distribution and particle separation. The collection system was designed using the predicted particle positions after enhancement. 
-The three outlets are positioned to separate the small particles, large particles, and excess buffer fluid while attempting to minimize overlap between particle streams.
+Ellie was not looking for a cyborg arm probe that would glimmer off the hospital lights. She only wanted an attachment that could rotate the probe freely, stay 
+secured to her hand, and was comfortable. My first prototype centered around two small 30x30x2 mm squares connected together with magnets. One square had a soft 
+watch band that could slip over her nub and be tightened while the other square had a Velcro latch that would fit tightly around the ultrasound probe. The magnets 
+held the two squares together firmly while allowing 360 degrees of rotation for the probe. I think Ellie reacted positively to the design because it was comfortable, 
+easy to get in and out of, and most importantly, was small and inconspicuous. There would be far less questioning about her skills as a nurse as my device allowed 
+her to easily maneuver the probe and made it seem to fit seamlessly in her hand. My solution did not draw any attention to the design itself and put the focus on 
+Ellie and her skills. She was not looking for something technically brilliant, she just wanted to be able to blend in and do her job normally.
 
-The device was designed with mostly parametric modeling meaning to find optimized channel shapes for different sized particles, the new particle max and min sizes would simply have to be imported into the parameters 
-and the device will update with the new optimized geometry. If larger particles wanted to be used, the device would automatically adjust the required channel sizes for the new bigger particles, but the current device 
-is limited by its height. If a particles diameter is larger than the current height of 0.3 mm, the particles would get stuck in the channel. Increasing channel height is not a simple task because with increased height 
-comes increased risk of sagging of the top surface of the device, also causing fluid disruptions and potentially causing the device to collapse in on the particles trapping them. Therefore, the device is inherently 
-limited by channel height.
+<h2>Final Design</h2>
 
-## Future Improvements
+After our first trial run with Ellie, I continued to work on the project attempting to fix two issues with my first design. One, magnets could affect a patient with 
+a pacemaker, so they should not be used for any device that comes close to the heart, which an ultrasound scan of the arm does. Secondly, Ellie wanted a second 
+degree of freedom so that she could spin the probe and rotate it both horizontally and vertically. After a couple iterations, seen below, I developed a ball detent 
+joint mechanism connected to a screw hinged joint. The ball detent joint replaced the magnet's original rotation while the hinge created the second degree of freedom. 
+The priority was still on minimizing the footprint, while having enough height to allow the probe to rotate ninety degrees around the hinge. The watch band was also 
+switched out for Velcro to make cleaning between patients easier. Utilizing SLS printing, I fabricated the final design out of PA12 powder. M3 self-threading screws 
+hold the design together and created the compression needed in the hinge joint.
 
-Inlet and Outlet flow rates were not calculated before testing, so random flowrates that were assumed ideal were used. Even with randomized flowrates, the device showed periods of succesful seperation and collection 
-of the different particles. Finding optimized flowrates for the calculated geometry would potentially increase the success rate of particle seperation. Additionally, based on the tested results, the large particles traveled
-at a slightly higher flow line than initally predicited, meaning some got sucked up into the small particle outlet. To fix this, more distance between the end of the enhacement channel and the start of the collection channel
-might allow the larger particles to reach their final predicited flow path. This could be done by increasing the wide section or increasing the distance between the end of the wide section and the start of the outlet collection
-chanels. 
+<img src="assets/img/prototype layout two.jpg" style="width: 100%; height: auto;">
+
+<h2>Reflection</h2>
+
+This is one of my proudest designs and favorite projects because I got to give a helping hand to someone else. Having the ability to make a positive impactful change 
+in someone’s life potentially because of something I designed and fabricated is why I love design.
 
 
-<div class="portfolio-video">
-  <video controls playsinline preload="metadata" width="100%">
-    <source src="{{ '/assets/MicroFluid Video.mp4' | relative_url }}" type="video/mp4">
-    Your browser does not support HTML video.
-  </video>
-</div>
 
-<img src="/assets/img/Technical Drawing with Dotted Wall Segment.png" style="width: 100%; height: auto;">
 
 {% include gallery caption="" %}
 
